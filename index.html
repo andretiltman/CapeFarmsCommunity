@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Open Community</title>
+  <meta name="description" content="Groups, announcements and local business listings for your community." />
+
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="theme-color" content="#0f3a5c" />
+
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Open Community" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <a class="hero-icon" href="index.html"><img src="icons/icon-192.png" alt="Open Community" /></a>
+    <h1 id="site-name">Open Community</h1>
+    <p id="site-tagline">Groups &amp; local info for your community</p>
+  </header>
+
+  <div class="wrap">
+    <section id="events-section" hidden>
+      <h2 class="section-title">Upcoming Events</h2>
+      <div class="panel events-row" id="events-panel"></div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Emergency Contacts</h2>
+      <div class="card-list">
+        <a class="card" href="emergency-services.html">
+          <span class="card-icon">🚨</span>
+          <span class="card-body">
+            <strong>Emergency Services</strong>
+            <span>Police, fire &amp; medical contacts</span>
+          </span>
+          <span class="card-arrow">›</span>
+        </a>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Local Directory</h2>
+      <div class="card-list">
+        <a class="card" href="businesses.html">
+          <span class="card-icon">🏪</span>
+          <span class="card-body">
+            <strong>Businesses</strong>
+            <span>Local business listings</span>
+          </span>
+          <span class="card-arrow">›</span>
+        </a>
+
+        <a class="card" href="areas.html">
+          <span class="card-icon">🗺️</span>
+          <span class="card-body">
+            <strong>Areas</strong>
+            <span>Browse businesses by area</span>
+          </span>
+          <span class="card-arrow">›</span>
+        </a>
+
+        <a class="card" href="categories.html">
+          <span class="card-icon">🏷️</span>
+          <span class="card-body">
+            <strong>Categories</strong>
+            <span>Browse businesses by type</span>
+          </span>
+          <span class="card-arrow">›</span>
+        </a>
+
+        <a class="card" href="shopping-centers.html">
+          <span class="card-icon">🏬</span>
+          <span class="card-body">
+            <strong>Shopping Centers</strong>
+            <span>Browse businesses by shopping center</span>
+          </span>
+          <span class="card-arrow">›</span>
+        </a>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Services</h2>
+      <div class="card-list">
+        <a class="card" href="services.html">
+          <span class="card-icon">🧰</span>
+          <span class="card-body">
+            <strong>List Services</strong>
+            <span>Plumbers, handymen &amp; other local services</span>
+          </span>
+          <span class="card-arrow">›</span>
+        </a>
+
+        <a class="card" href="service-categories.html">
+          <span class="card-icon">🏷️</span>
+          <span class="card-body">
+            <strong>Service Categories</strong>
+            <span>Browse services by type</span>
+          </span>
+          <span class="card-arrow">›</span>
+        </a>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Arts &amp; Culture</h2>
+      <div class="card-list">
+        <a class="card" href="music.html">
+          <span class="card-icon">🎵</span>
+          <span class="card-body">
+            <strong>Music</strong>
+            <span>Local artists &amp; venues</span>
+          </span>
+          <span class="card-arrow">›</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Populated from config.js's whatsappGroups — edit the list there, not here. -->
+    <section id="whatsapp-groups-section">
+      <h2 class="section-title">WhatsApp Groups</h2>
+      <div class="card-list" id="whatsapp-groups-list"></div>
+    </section>
+
+    <div id="install-banner">
+      <p id="install-text">Install this app on your phone for quick access.</p>
+      <button id="install-button" type="button">Add to Home Screen</button>
+    </div>
+
+    <footer>
+      <p><a id="footer-link" href="https://github.com/andretiltman/OpenCommunity" target="_blank" rel="noopener">Open Community on GitHub</a></p>
+    </footer>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="site.js"></script>
+  <script src="events.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
