@@ -1,0 +1,11 @@
+{
+  "name": "Sheet Street",
+  "category": "Home",
+  "description": "Home, furniture and decor retailer at Atlantis City Mall.",
+  "featured": false,
+  "contact": {
+    "phone": "(021) 573 1078"
+  },
+  "area": "Atlantis",
+  "shoppingCenter": "Atlantis City Mall"
+}

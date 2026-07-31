@@ -1,0 +1,11 @@
+{
+  "name": "Power Fashion",
+  "category": "Fashion",
+  "description": "Clothing and fashion retailer at Atlantis City Mall.",
+  "featured": false,
+  "contact": {
+    "phone": "(031) 570 8544"
+  },
+  "area": "Atlantis",
+  "shoppingCenter": "Atlantis City Mall"
+}

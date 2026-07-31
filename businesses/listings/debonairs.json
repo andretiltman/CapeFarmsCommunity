@@ -1,0 +1,11 @@
+{
+  "name": "Debonairs",
+  "category": "Food",
+  "description": "Food outlet at Atlantis City Mall.",
+  "featured": false,
+  "contact": {
+    "phone": "(011) 424 1099"
+  },
+  "area": "Atlantis",
+  "shoppingCenter": "Atlantis City Mall"
+}

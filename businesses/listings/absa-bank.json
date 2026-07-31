@@ -1,0 +1,11 @@
+{
+  "name": "ABSA Bank",
+  "category": "Bank",
+  "description": "Banking services at Atlantis City Mall.",
+  "featured": false,
+  "contact": {
+    "phone": "(021) 572 8200"
+  },
+  "area": "Atlantis",
+  "shoppingCenter": "Atlantis City Mall"
+}

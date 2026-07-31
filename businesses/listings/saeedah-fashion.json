@@ -1,0 +1,11 @@
+{
+  "name": "Saeedah Fashion",
+  "category": "Fashion",
+  "description": "Clothing and fashion retailer at Atlantis City Mall.",
+  "featured": false,
+  "contact": {
+    "phone": "(084) 026 2306"
+  },
+  "area": "Atlantis",
+  "shoppingCenter": "Atlantis City Mall"
+}

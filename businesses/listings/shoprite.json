@@ -1,0 +1,11 @@
+{
+  "name": "Shoprite",
+  "category": "Department Store",
+  "description": "Department store at Atlantis City Mall.",
+  "featured": false,
+  "contact": {
+    "phone": "(021) 571 8140"
+  },
+  "area": "Atlantis",
+  "shoppingCenter": "Atlantis City Mall"
+}

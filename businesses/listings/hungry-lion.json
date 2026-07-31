@@ -1,0 +1,11 @@
+{
+  "name": "Hungry Lion",
+  "category": "Food",
+  "description": "Food outlet at Atlantis City Mall.",
+  "featured": false,
+  "contact": {
+    "phone": "(021) 572 4201"
+  },
+  "area": "Atlantis",
+  "shoppingCenter": "Atlantis City Mall"
+}

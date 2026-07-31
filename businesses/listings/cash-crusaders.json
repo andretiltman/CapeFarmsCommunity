@@ -1,0 +1,11 @@
+{
+  "name": "Cash Crusaders",
+  "category": "Speciality",
+  "description": "Speciality retailer at Atlantis City Mall.",
+  "featured": false,
+  "contact": {
+    "phone": "(021) 572 0299"
+  },
+  "area": "Atlantis",
+  "shoppingCenter": "Atlantis City Mall"
+}

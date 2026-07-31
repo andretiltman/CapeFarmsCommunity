@@ -1,0 +1,11 @@
+{
+  "name": "Best Home & Electric",
+  "category": "Home",
+  "description": "Home, furniture and decor retailer at Atlantis City Mall.",
+  "featured": false,
+  "contact": {
+    "phone": "(021) 055 4658"
+  },
+  "area": "Atlantis",
+  "shoppingCenter": "Atlantis City Mall"
+}

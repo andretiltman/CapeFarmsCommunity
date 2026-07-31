@@ -1,0 +1,11 @@
+{
+  "name": "Sleepmaster",
+  "category": "Home",
+  "description": "Home, furniture and decor retailer at Atlantis City Mall.",
+  "featured": false,
+  "contact": {
+    "phone": "(021) 572 8604"
+  },
+  "area": "Atlantis",
+  "shoppingCenter": "Atlantis City Mall"
+}

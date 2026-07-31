@@ -1,0 +1,11 @@
+{
+  "name": "Finbond Mutual Bank",
+  "category": "Bank",
+  "description": "Banking services at Atlantis City Mall.",
+  "featured": false,
+  "contact": {
+    "phone": "(087) 980 7005"
+  },
+  "area": "Atlantis",
+  "shoppingCenter": "Atlantis City Mall"
+}

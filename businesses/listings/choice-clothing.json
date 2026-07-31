@@ -1,0 +1,11 @@
+{
+  "name": "Choice Clothing",
+  "category": "Fashion",
+  "description": "Clothing and fashion retailer at Atlantis City Mall.",
+  "featured": false,
+  "contact": {
+    "phone": "(021) 572 5791"
+  },
+  "area": "Atlantis",
+  "shoppingCenter": "Atlantis City Mall"
+}

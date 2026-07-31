@@ -1,0 +1,11 @@
+{
+  "name": "Rage Shoes",
+  "category": "Footwear",
+  "description": "Footwear retailer at Atlantis City Mall.",
+  "featured": false,
+  "contact": {
+    "phone": "(021) 572 2939"
+  },
+  "area": "Atlantis",
+  "shoppingCenter": "Atlantis City Mall"
+}

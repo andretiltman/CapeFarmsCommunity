@@ -1,0 +1,11 @@
+{
+  "name": "Frederik Jansen",
+  "category": "Eye Care",
+  "description": "Optometrist and eyewear retailer at Atlantis City Mall.",
+  "featured": false,
+  "contact": {
+    "phone": "(021) 572 6436"
+  },
+  "area": "Atlantis",
+  "shoppingCenter": "Atlantis City Mall"
+}
