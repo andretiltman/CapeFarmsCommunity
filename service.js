@@ -30,6 +30,9 @@ function renderService(item) {
   if (item.contact?.email) {
     links.push(`<a href="mailto:${escapeHtml(item.contact.email)}">Email</a>`);
   }
+  if (item.contact?.facebook) {
+    links.push(`<a href="${escapeHtml(item.contact.facebook)}" target="_blank" rel="noopener">Facebook</a>`);
+  }
   if (item.website) {
     links.push(`<a href="${escapeHtml(item.website)}" target="_blank" rel="noopener">Website</a>`);
   }

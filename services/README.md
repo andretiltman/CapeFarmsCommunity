@@ -19,7 +19,8 @@ after the provider (lowercase, hyphen-separated), e.g. `listings/acme-it.json`.
   "contact": {
     "phone": "+27 00 000 0000",
     "whatsapp": "https://wa.me/27000000000",
-    "email": "optional@example.com"
+    "email": "optional@example.com",
+    "facebook": "https://facebook.com/optional-page"
   },
   "website": "https://optional-website.example.com",
   "hours": "e.g. Mon-Fri 08:00-17:00, or Available 24/7",
