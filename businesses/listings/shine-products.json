@@ -1,0 +1,11 @@
+{
+  "name": "Shine Products",
+  "category": "Home",
+  "description": "Home, furniture and decor retailer at Atlantis City Mall.",
+  "featured": false,
+  "contact": {
+    "phone": "(021) 873 2561"
+  },
+  "area": "Atlantis",
+  "shoppingCenter": "Atlantis City Mall"
+}

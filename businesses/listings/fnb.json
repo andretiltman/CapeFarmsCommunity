@@ -1,0 +1,11 @@
+{
+  "name": "FNB",
+  "category": "Bank",
+  "description": "Banking services at Atlantis City Mall.",
+  "featured": false,
+  "contact": {
+    "phone": "(087) 345 6660"
+  },
+  "area": "Atlantis",
+  "shoppingCenter": "Atlantis City Mall"
+}

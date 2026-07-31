@@ -1,0 +1,11 @@
+{
+  "name": "Tasty Foods",
+  "category": "Food",
+  "description": "Food outlet at Atlantis City Mall.",
+  "featured": false,
+  "contact": {
+    "phone": "(067) 631 9073"
+  },
+  "area": "Atlantis",
+  "shoppingCenter": "Atlantis City Mall"
+}

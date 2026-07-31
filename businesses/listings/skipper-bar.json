@@ -1,0 +1,11 @@
+{
+  "name": "Skipper Bar",
+  "category": "Fashion",
+  "description": "Clothing and fashion retailer at Atlantis City Mall.",
+  "featured": false,
+  "contact": {
+    "phone": "(010) 006 1548"
+  },
+  "area": "Atlantis",
+  "shoppingCenter": "Atlantis City Mall"
+}

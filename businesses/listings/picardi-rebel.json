@@ -1,0 +1,11 @@
+{
+  "name": "Picardi Rebel",
+  "category": "Liquor Store",
+  "description": "Liquor store at Atlantis City Mall.",
+  "featured": false,
+  "contact": {
+    "phone": "(021) 572 7261"
+  },
+  "area": "Atlantis",
+  "shoppingCenter": "Atlantis City Mall"
+}

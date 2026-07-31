@@ -1,0 +1,11 @@
+{
+  "name": "Happy Family",
+  "category": "Speciality",
+  "description": "Speciality retailer at Atlantis City Mall.",
+  "featured": false,
+  "contact": {
+    "phone": "(083) 772 6983"
+  },
+  "area": "Atlantis",
+  "shoppingCenter": "Atlantis City Mall"
+}

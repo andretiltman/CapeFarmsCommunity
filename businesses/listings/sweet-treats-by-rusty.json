@@ -1,0 +1,11 @@
+{
+  "name": "Sweet Treats by Rusty",
+  "category": "Food",
+  "description": "Food outlet at Atlantis City Mall.",
+  "featured": false,
+  "contact": {
+    "phone": "084 785 8527"
+  },
+  "area": "Atlantis",
+  "shoppingCenter": "Atlantis City Mall"
+}

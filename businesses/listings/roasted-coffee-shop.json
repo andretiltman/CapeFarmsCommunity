@@ -1,0 +1,11 @@
+{
+  "name": "Roasted Coffee Shop",
+  "category": "Coffee Shop",
+  "description": "Coffee shop at Atlantis City Mall.",
+  "featured": false,
+  "contact": {
+    "phone": "067 745 6647"
+  },
+  "area": "Atlantis",
+  "shoppingCenter": "Atlantis City Mall"
+}

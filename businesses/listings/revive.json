@@ -1,0 +1,11 @@
+{
+  "name": "Revive",
+  "category": "Beauty",
+  "description": "Beauty and cosmetics retailer at Atlantis City Mall.",
+  "featured": false,
+  "contact": {
+    "phone": "(076) 248 2051"
+  },
+  "area": "Atlantis",
+  "shoppingCenter": "Atlantis City Mall"
+}

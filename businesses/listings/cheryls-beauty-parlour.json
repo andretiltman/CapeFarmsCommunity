@@ -1,0 +1,11 @@
+{
+  "name": "Cheryl's Beauty Parlour",
+  "category": "Beauty",
+  "description": "Beauty and cosmetics retailer at Atlantis City Mall.",
+  "featured": false,
+  "contact": {
+    "phone": "(068) 244 7844"
+  },
+  "area": "Atlantis",
+  "shoppingCenter": "Atlantis City Mall"
+}

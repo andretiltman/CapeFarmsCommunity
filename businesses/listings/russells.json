@@ -1,0 +1,11 @@
+{
+  "name": "Russell's",
+  "category": "Home",
+  "description": "Home, furniture and decor retailer at Atlantis City Mall.",
+  "featured": false,
+  "contact": {
+    "phone": "(021) 571 7040"
+  },
+  "area": "Atlantis",
+  "shoppingCenter": "Atlantis City Mall"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Fashion World",
+  "category": "Fashion",
+  "description": "Clothing and fashion retailer at Atlantis City Mall.",
+  "featured": false,
+  "contact": {
+    "phone": "(021) 572 4275"
+  },
+  "area": "Atlantis",
+  "shoppingCenter": "Atlantis City Mall"
+}

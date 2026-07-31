@@ -1,0 +1,11 @@
+{
+  "name": "Blue Gem",
+  "category": "Jewellery",
+  "description": "Jewellery and accessories retailer at Atlantis City Mall.",
+  "featured": false,
+  "contact": {
+    "phone": "(073) 339 1493"
+  },
+  "area": "Atlantis",
+  "shoppingCenter": "Atlantis City Mall"
+}

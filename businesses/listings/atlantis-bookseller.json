@@ -1,0 +1,11 @@
+{
+  "name": "Atlantis Bookseller",
+  "category": "Speciality",
+  "description": "Speciality retailer at Atlantis City Mall.",
+  "featured": false,
+  "contact": {
+    "phone": "(021) 572 6265"
+  },
+  "area": "Atlantis",
+  "shoppingCenter": "Atlantis City Mall"
+}

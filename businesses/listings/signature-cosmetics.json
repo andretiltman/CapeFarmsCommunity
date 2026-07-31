@@ -1,0 +1,11 @@
+{
+  "name": "Signature Cosmetics",
+  "category": "Beauty",
+  "description": "Beauty and cosmetics retailer at Atlantis City Mall.",
+  "featured": false,
+  "contact": {
+    "phone": "(065) 673 1309"
+  },
+  "area": "Atlantis",
+  "shoppingCenter": "Atlantis City Mall"
+}

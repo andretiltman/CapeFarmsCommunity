@@ -1,0 +1,11 @@
+{
+  "name": "Net1",
+  "category": "Services",
+  "description": "Local service provider at Atlantis City Mall.",
+  "featured": false,
+  "contact": {
+    "phone": "(011) 771 3850"
+  },
+  "area": "Atlantis",
+  "shoppingCenter": "Atlantis City Mall"
+}

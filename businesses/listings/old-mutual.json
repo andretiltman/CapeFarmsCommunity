@@ -1,0 +1,11 @@
+{
+  "name": "Old Mutual",
+  "category": "Financial Services",
+  "description": "Financial services at Atlantis City Mall.",
+  "featured": false,
+  "contact": {
+    "phone": "(021) 572 9165"
+  },
+  "area": "Atlantis",
+  "shoppingCenter": "Atlantis City Mall"
+}
